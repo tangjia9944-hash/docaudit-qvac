@@ -1,0 +1,9 @@
+# Local model weights & binaries (downloaded on demand, never committed)
+models/
+bin/
+node_modules/
+uploads/
+__pycache__/
+*.pyc
+*.gguf
+*.zip

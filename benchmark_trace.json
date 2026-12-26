@@ -1,0 +1,196 @@
+{
+  "mode": "LIVE qvac/VisionPsy2-850M-GGUF (local llama-server b13718, CPU)",
+  "timestamp": "2026-12-26 06:03 UTC",
+  "passed": 5,
+  "total": 5,
+  "traces": [
+    {
+      "id": "case_01",
+      "result": {
+        "backend": "llama-server (qvac/VisionPsy2-850M-GGUF)",
+        "pass1_latency_s": 3.003,
+        "pass2_latency_s": 0.0,
+        "pass2_triggered": false,
+        "extracted": {
+          "vendor": "HARBOR ROASTERY CAFE",
+          "date": "2026-12-19",
+          "currency": "USD",
+          "line_items": [
+            {
+              "name": "2x Flat White (Oat)",
+              "amount": "11.00"
+            },
+            {
+              "name": "1x Almond Croissant",
+              "amount": "5.50"
+            },
+            {
+              "name": "1x Avocado Toast",
+              "amount": "13.50"
+            },
+            {
+              "name": "1x Cold Brew Bottle",
+              "amount": "6.00"
+            }
+          ],
+          "subtotal": "36.00",
+          "tax": "3.06",
+          "total": "39.06"
+        },
+        "arithmetic_audit": {
+          "items_sum": 36.0,
+          "subtotal": 36.0,
+          "tax": 3.06,
+          "expected_total": 39.06,
+          "printed_total": 39.06,
+          "items_vs_subtotal_diff": 0.0,
+          "total_discrepancy": 0.0,
+          "math_verified": true
+        },
+        "pass2_verification": null
+      }
+    },
+    {
+      "id": "case_02",
+      "result": {
+        "backend": "llama-server (qvac/VisionPsy2-850M-GGUF)",
+        "pass1_latency_s": 2.53,
+        "pass2_latency_s": 0.0,
+        "pass2_triggered": false,
+        "extracted": {
+          "vendor": "METRO EXPRESS HARDWARE",
+          "date": "2026-12-21",
+          "currency": "USD",
+          "line_items": [
+            {
+              "name": "USB-C 100W Braided Cable",
+              "amount": "18.00"
+            },
+            {
+              "name": "Aluminum Laptop Stand",
+              "amount": "42.00"
+            },
+            {
+              "name": "AA Alkaline 8-Pack",
+              "amount": "9.50"
+            }
+          ],
+          "subtotal": 69.5,
+          "tax": 6.95,
+          "total": 76.45
+        },
+        "arithmetic_audit": {
+          "items_sum": 69.5,
+          "subtotal": 69.5,
+          "tax": 6.95,
+          "expected_total": 76.45,
+          "printed_total": 76.45,
+          "items_vs_subtotal_diff": 0.0,
+          "total_discrepancy": 0.0,
+          "math_verified": true
+        },
+        "pass2_verification": null
+      }
+    },
+    {
+      "id": "case_03",
+      "result": {
+        "backend": "llama-server (qvac/VisionPsy2-850M-GGUF)",
+        "pass1_latency_s": 2.906,
+        "pass2_latency_s": 0.0,
+        "pass2_triggered": false,
+        "extracted": {
+          "vendor": "Pacific Cloud Labs Ltd.",
+          "date": "2026-12-22",
+          "currency": "USD",
+          "line_items": [
+            {
+              "name": "Edge GPU Inference Node (边缘推理节点)",
+              "amount": 120.0
+            },
+            {
+              "name": "Dedicated SSD Storage 2TB (高速存储)",
+              "amount": 45.0
+            },
+            {
+              "name": "Priority Technical Support (技术支持)",
+              "amount": 35.0
+            }
+          ],
+          "subtotal": 200.0,
+          "tax": 12.0,
+          "total": 212.0
+        },
+        "arithmetic_audit": {
+          "items_sum": 200.0,
+          "subtotal": 200.0,
+          "tax": 12.0,
+          "expected_total": 212.0,
+          "printed_total": 212.0,
+          "items_vs_subtotal_diff": 0.0,
+          "total_discrepancy": 0.0,
+          "math_verified": true
+        },
+        "pass2_verification": null
+      }
+    },
+    {
+      "id": "case_04",
+      "result": {
+        "backend": "llama-server (qvac/VisionPsy2-850M-GGUF)",
+        "pass1_latency_s": 5.928,
+        "pass2_latency_s": 5.668,
+        "pass2_triggered": true,
+        "extracted": {
+          "vendor": "BISTRO LUNA",
+          "date": "2026-12-23",
+          "currency": "USD",
+          "line_items": [
+            {
+              "name": "1x Grilled Salmon",
+              "amount": "24.00"
+            },
+            {
+              "name": "1x Caesar Salad",
+              "amount": "11.50"
+            },
+            {
+              "name": "1x Sparkling Water",
+              "amount": "4.00"
+            }
+          ],
+          "subtotal": 39.5,
+          "tax": 4.0,
+          "total": 48.5
+        },
+        "arithmetic_audit": {
+          "items_sum": 39.5,
+          "subtotal": 39.5,
+          "tax": 4.0,
+          "expected_total": 43.5,
+          "printed_total": 48.5,
+          "items_vs_subtotal_diff": 0.0,
+          "total_discrepancy": 5.0,
+          "math_verified": false
+        },
+        "pass2_verification": {
+          "recheck_confirmed_overcharge": true,
+          "corrected_subtotal": 39.5,
+          "corrected_tax": 4.0,
+          "corrected_total": 43.5,
+          "explanation": "Printed total $48.50 exceeds arithmetic sum of subtotal $39.50 and tax $4.00, indicating overcharge of $5.00"
+        }
+      }
+    },
+    {
+      "id": "case_05",
+      "raw_answer": "{\n    \"peak_quarter\": \"Q4 2026\",\n    \"peak_value_k\": 86,\n    \"delta_over_q1_k\": 52\n}",
+      "parsed": {
+        "peak_quarter": "Q4 2026",
+        "peak_value_k": 86,
+        "delta_over_q1_k": 52
+      },
+      "latency_s": 5.095
+    }
+  ]
+}

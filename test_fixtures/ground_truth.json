@@ -1,0 +1,136 @@
+[
+  {
+    "id": "case_01",
+    "file": "case_01_clean_receipt.png",
+    "kind": "receipt",
+    "difficulty": "baseline",
+    "expected": {
+      "vendor": "HARBOR ROASTERY CAFE",
+      "date": "2026-12-19",
+      "currency": "USD",
+      "subtotal": 36.0,
+      "tax": 3.06,
+      "total": 39.06,
+      "line_items": [
+        {
+          "name": "2x Flat White (Oat)",
+          "amount": 11.0
+        },
+        {
+          "name": "1x Almond Croissant",
+          "amount": 5.5
+        },
+        {
+          "name": "1x Avocado Toast",
+          "amount": 13.5
+        },
+        {
+          "name": "1x Cold Brew Bottle",
+          "amount": 6.0
+        }
+      ],
+      "expect_math_mismatch": false
+    }
+  },
+  {
+    "id": "case_02",
+    "file": "case_02_skewed_noisy_receipt.png",
+    "kind": "receipt",
+    "difficulty": "tricky_rotated_noisy",
+    "expected": {
+      "vendor": "METRO EXPRESS HARDWARE",
+      "date": "2026-12-21",
+      "currency": "USD",
+      "subtotal": 69.5,
+      "tax": 6.95,
+      "total": 76.45,
+      "line_items": [
+        {
+          "name": "USB-C 100W Braided Cable",
+          "amount": 18.0
+        },
+        {
+          "name": "Aluminum Laptop Stand",
+          "amount": 42.0
+        },
+        {
+          "name": "AA Alkaline 8-Pack",
+          "amount": 9.5
+        }
+      ],
+      "expect_math_mismatch": false
+    }
+  },
+  {
+    "id": "case_03",
+    "file": "case_03_bilingual_invoice.png",
+    "kind": "invoice",
+    "difficulty": "tricky_bilingual_table",
+    "expected": {
+      "vendor": "Pacific Cloud Labs Ltd.",
+      "date": "2026-12-22",
+      "currency": "USD",
+      "subtotal": 200.0,
+      "tax": 12.0,
+      "total": 212.0,
+      "line_items": [
+        {
+          "name": "Edge GPU Inference Node",
+          "amount": 120.0
+        },
+        {
+          "name": "Dedicated SSD Storage 2TB",
+          "amount": 45.0
+        },
+        {
+          "name": "Priority Technical Support",
+          "amount": 35.0
+        }
+      ],
+      "expect_math_mismatch": false
+    }
+  },
+  {
+    "id": "case_04",
+    "file": "case_04_math_mismatch_receipt.png",
+    "kind": "receipt",
+    "difficulty": "tricky_overcharge_audit",
+    "expected": {
+      "vendor": "BISTRO LUNA DINNER",
+      "date": "2026-12-23",
+      "currency": "USD",
+      "subtotal": 39.5,
+      "tax": 4.0,
+      "total": 48.5,
+      "true_computed_total": 43.5,
+      "line_items": [
+        {
+          "name": "1x Grilled Salmon",
+          "amount": 24.0
+        },
+        {
+          "name": "1x Caesar Salad",
+          "amount": 11.5
+        },
+        {
+          "name": "1x Sparkling Water",
+          "amount": 4.0
+        }
+      ],
+      "expect_math_mismatch": true
+    }
+  },
+  {
+    "id": "case_05",
+    "file": "case_05_revenue_bar_chart.png",
+    "kind": "chart_qa",
+    "difficulty": "tricky_visual_chart",
+    "question": "Which quarter had the highest revenue, what was its exact value, and by how much did it exceed Q1 2026?",
+    "expected": {
+      "peak_quarter": "Q4 2026",
+      "peak_value_k": 86,
+      "q1_value_k": 34,
+      "delta_over_q1_k": 52
+    }
+  }
+]
